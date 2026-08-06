@@ -12,3 +12,9 @@
 # Sistema Operativo
 .DS_Store
 Thumbs.db
+
+# Logs y datos de prueba
+logs/
+*.log
+*.csv
+

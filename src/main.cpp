@@ -55,7 +55,7 @@ int lcdPage = 0;
 int lastButtonState = HIGH, currentButtonState = HIGH;
 unsigned long lastDebounceTime = 0, lastReadTime = 0;
 const unsigned long DEBOUNCE_DELAY = 50;
-const unsigned long READ_INTERVAL = 1000; // 1 segundo
+const unsigned long READ_INTERVAL = 2000; // Leer sensores cada 2 segundos
 
 // Declaración de funciones
 void readSensors();
@@ -216,7 +216,8 @@ void readSensors() {
   }
 
   // --- 1. LECTURA FORMATEADA PARA TERMINAL HUMANA ---
-  Serial.println("\n----------------- [Lab CODICE] -----------------");
+  Serial.println("\n\n=================================================");
+  Serial.println("----------------- [Lab CODICE] -----------------");
   Serial.println("---------- [Camara de envejecimiento] ----------");
   Serial.println("----------------- [ LECTURAS ] -----------------");
   if (hasSi7021) {
@@ -231,6 +232,7 @@ void readSensors() {
   if (hasBMP180 || hasBMP280) {
     Serial.printf("BMP    -> Presion: %.2f hPa | Temp: %.2f *C\n", pressure, tempBMP);
   }
+  Serial.println("=================================================\n");
 
   // --- 2. TRAMA JSON PARA LA APLICACIÓN DE PYTHON ---
   StaticJsonDocument<300> doc;
