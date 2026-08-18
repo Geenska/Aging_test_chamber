@@ -6,7 +6,7 @@
 ![C++ Embedded](https://img.shields.io/badge/Firmware-C%2B%2B%20%2F%20Arduino-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python Version](https://img.shields.io/badge/Python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![GUI Engine](https://img.shields.io/badge/GUI-CustomTkinter%20%2F%20Matplotlib-00599C?style=for-the-badge&logo=python&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+![License](https://img.shields.io/badge/License-GNU%20GPL%20v3.0-blue?style=for-the-badge)
 ![Institution](https://img.shields.io/badge/INAH-CNCPC%20%2F%20CÓDICE-red?style=for-the-badge)
 
 **Aging Test Chamber** es un sistema mecatrónico y software de adquisición de datos diseñado para la automatización, control ambiental y monitoreo en tiempo real de cámaras de envejecimiento acelerado. 
@@ -228,4 +228,4 @@ Proyecto concebido y desarrollado para el **Laboratorio CÓDICE** y la **CNCPC**
 
 ## 📄 Licencia
 
-Este proyecto se distribuye bajo los términos de la licencia libre **MIT**. Para más detalles, consulta el archivo [`LICENSE`](LICENSE).
+Este proyecto se distribuye bajo los términos de la licencia libre **GNU General Public License v3.0 (GPL-3.0)**. Para más detalles, consulta el archivo [`LICENSE`](LICENSE).
